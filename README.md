@@ -26,4 +26,6 @@ Then visit `http://localhost:8000`.
 
 ## Deployment
 
+Live app: [https://simple-todo-app-sand.vercel.app](https://simple-todo-app-sand.vercel.app)
+
 Hosted as a static site on [Vercel](https://vercel.com).
